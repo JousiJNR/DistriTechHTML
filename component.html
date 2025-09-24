@@ -1,0 +1,319 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Space+Grotesk%3Awght%40400%3B500%3B700"
+    />
+
+    <title>Stitch Design</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div class="relative flex size-full min-h-screen flex-col bg-[#f9fbf9] group/design-root overflow-x-hidden" style='font-family: "Space Grotesk", "Noto Sans", sans-serif;'>
+      <div class="layout-container flex h-full grow flex-col">
+                <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#eaf0ea] px-10 py-3">
+                  <!-- Logo + Navegación izquierda -->
+                  <div class="flex items-center gap-10 text-[#111811]">
+                    <!-- Logo con efecto hover -->
+                    <a href="index.html" class="flex items-center gap-4 hover:text-[#38dc76] transition-colors duration-200">
+                      <div class="size-4">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_6_535)">
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                          fill="currentColor"
+                        ></path>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_6_535"><rect width="48" height="48" fill="white"></rect></clipPath>
+                      </defs>
+                    </svg>
+                  </div>
+                      <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">DistriTech</h2>
+                    </a>
+
+                    <!-- Navegación -->
+                    <div class="flex items-center gap-9">
+                      <a class="text-sm font-medium leading-normal hover:text-[#38dc76] transition-colors duration-200" href="index.html">Inicio</a>
+                      <a class="text-sm font-medium leading-normal hover:text-[#38dc76] transition-colors duration-200" href="pc_build.html">Arma tu PC</a>
+                      <a class="text-sm font-medium leading-normal hover:text-[#38dc76] transition-colors duration-200" href="component.html">Componentes</a>
+                      <a class="text-sm font-medium leading-normal hover:text-[#38dc76] transition-colors duration-200" href="comunity.html">Comunidad</a>
+                      <a class="text-sm font-medium leading-normal hover:text-[#38dc76] transition-colors duration-200" href="us.html">Nosotros</a>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-6">
+                    <!-- Barra de búsqueda -->
+                    <label class="flex flex-col min-w-40 !h-10 max-w-64">
+                      <div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+                        <div class="text-[#5f865f] flex border-none bg-[#eaf0ea] items-center justify-center pl-4 rounded-l-xl border-r-0">
+                          <!-- Icono de búsqueda -->
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"
+                    ></path>
+                  </svg>
+                        </div>
+                        <input
+                          placeholder="Search"
+                          class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#111811] focus:outline-0 focus:ring-0 border-none bg-[#eaf0ea] focus:border-none h-full placeholder:text-[#5f865f] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                        />
+                      </div>
+                    </label>
+
+                    <!-- Botón carrito (el original) -->
+                      <button
+                        class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-[#eaf0ea] text-[#111811] gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5"
+                      >
+                        <div class="text-[#111811]" data-icon="ShoppingCart" data-size="20px" data-weight="regular">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                            <path
+                              d="M222.14,58.87A8,8,0,0,0,216,56H54.68L49.79,29.14A16,16,0,0,0,34.05,16H16a8,8,0,0,0,0,16h18L59.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,152,204a28,28,0,1,0,28-28H83.17a8,8,0,0,1-7.87-6.57L72.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,222.14,58.87ZM96,204a12,12,0,1,1-12-12A12,12,0,0,1,96,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,192,204Zm4-74.57A8,8,0,0,1,188.1,136H69.22L57.59,72H206.41Z"
+                            ></path>
+                          </svg>
+                        </div>
+                      </button>
+
+                    <!-- Botón de Iniciar Sesión -->
+                    <a
+                      href="login.html"
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-[#38DC76] text-[#111811] text-sm font-bold leading-normal tracking-[0.015em] hover:bg-[#2fc566] transition-colors"
+                    >
+                      <span class="truncate">Iniciar Sesión</span>
+                    </a>
+                  </div>
+                </header>
+
+
+        <div class="px-40 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <div class="flex flex-wrap justify-between gap-3 p-4">
+              <p class="text-[#111811] tracking-light text-[32px] font-bold leading-tight min-w-72">Componentes de Computadora</p>
+            </div>
+            <div class="flex gap-3 p-3 flex-wrap pr-4">
+              <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#eaf0ea] pl-4 pr-4">
+                <p class="text-[#111811] text-sm font-medium leading-normal">Procesadores</p>
+              </div>
+              <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#eaf0ea] pl-4 pr-4">
+                <p class="text-[#111811] text-sm font-medium leading-normal">Tarjetas Gráficas</p>
+              </div>
+              <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#eaf0ea] pl-4 pr-4">
+                <p class="text-[#111811] text-sm font-medium leading-normal">Memorias RAM</p>
+              </div>
+              <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#eaf0ea] pl-4 pr-4">
+                <p class="text-[#111811] text-sm font-medium leading-normal">Almacenamiento</p>
+              </div>
+              <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#eaf0ea] pl-4 pr-4">
+                <p class="text-[#111811] text-sm font-medium leading-normal">Fuentes de Poder</p>
+              </div>
+              <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#eaf0ea] pl-4 pr-4">
+                <p class="text-[#111811] text-sm font-medium leading-normal">Gabinetes</p>
+              </div>
+            </div>
+            <div class="px-4 py-3">
+              <label class="flex flex-col min-w-40 h-12 w-full">
+                <div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+                  <div
+                    class="text-[#5f865f] flex border-none bg-[#eaf0ea] items-center justify-center pl-4 rounded-l-xl border-r-0"
+                    data-icon="MagnifyingGlass"
+                    data-size="24px"
+                    data-weight="regular"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <input
+                    placeholder="Buscar componentes..."
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#111811] focus:outline-0 focus:ring-0 border-none bg-[#eaf0ea] focus:border-none h-full placeholder:text-[#5f865f] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                    value=""
+                  />
+                </div>
+              </label>
+            </div>
+            <h2 class="text-[#111811] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Procesadores</h2>
+            <div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-3 p-4">
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAff0t9D5WVXPqnmhK9gBsr5rYiJS7SWHvoTFOi3SMZZEAzPI-9lIqLpoEINSlX7W4yWfMNCK2HFV2lTuNAAjzA73jejl2LCstAxwAxzlJIBWo8EIDE0HV2pahITycpNrnka34HUb9LaHKoVCskf9TfmpB3tCo68d8bjFj1G3AHCnVi-S4EcwQdoEBU2TpPWf_QhJcQPl6UTzBgrdtObdcozlL-rDqYaCjMB8k1aAXS3Zfk3Ecpe5225uykNG4VCSlMMwXuhMTR1ME6");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Procesador Intel Core i9</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">16 núcleos, 24 hilos</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBMJt7tpDxYHjLYpDEPytTh-4eeJ0Fj_wXGD66ghV7CF7h4Vfh05W46ud6RIhMyawfFDyzETMI1PCJam7y_cO68pArKioeqgBvnoUTF_S2HTtCxSLTpYHZSlXaeShEA9puIprmM4Yh7ZASm2TKhQhwRHbw8akakY8OA2iL9yXFJYw8md54jUaz9wtukKyfe25ZiKhlh_sAWuiCTjYBw5TIwCh_l_ggnAqWq2IaNOl-JmJZbmy2QEAUaYE-myJ8CjDx07T5r6874gCNi");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Procesador AMD Ryzen 9</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">12 núcleos, 24 hilos</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBPaeCIzo8cPTLrBAzd0xV5CIeZwJ3QqBf7k5mtq3wqagQAjpwe5O0FrTL2kAqVXLTJ2J7Eg4AFIZdS4aJE_nrUK4Tpz_ek4n5aVI1jkHk0POSsV4nRir5e6fNHxapjRCOcJcinKdaci9bkko60lOw1vuxOEbJv2zSqqVbYpy7dnP6ooALf_egBIgX9eMhI-OfHqIiEsCwhoglBnQnTQum3VkpoaAFl8bDX1T30GJCuJs6_3qlJppuPW7udXCeYdFEz9NwEc9H0QloG");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Procesador Intel Core i7</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">12 núcleos, 20 hilos</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAr4Z4C8mNV4r9H9Q1RrpVxduFGXXti5ebRHelCdTgd0C_3goeQPY3ha3qslhpYepqb4wqLozoWySMUv-oJbcSxEk8MlrRvYBEEGc5BoukFKCzS0tOTrR0BlBuSMyqY5Dx8alxQF50g4sSRZPaftqDAuZvI6Zyqx_qE7rxDPwddLkiHxYzSDt1M3g5M9TfztnoYnwDM5Qqy84olKqaU4R8ro6ZqAggE7rMVnFL541gh_BOhv4WM3EAqZbIp7fKdOA-1TeANHWErXRM1");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Procesador AMD Ryzen 7</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">8 núcleos, 16 hilos</p>
+                </div>
+              </div>
+            </div>
+            <h2 class="text-[#111811] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Tarjetas Gráficas</h2>
+            <div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-3 p-4">
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBjfZn1qwCHFHrX3IBKbmmCZgANn593diykoSSKM_G9XonO_aYuARAhU6tVfre7JmSF_c-RZblEAlymk0AfalcT0K5cbSOhoTtWyFoMUb6UWcs2zbZN0khneHzxMUhdpaLJLFBFXsTWg924AY1a7VVluYLk0reDqlcMEQO2DzssfZD4TkiP4uoCGzoVsUc2L_0fRJECT_JfdwAS8okHPc6POR5THWtyke98JR9FkCIeC1kgcT6rP83eCGdqMyEW23jWTw6F_ZGlSgxV");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Tarjeta Gráfica NVIDIA GeForce RTX 4090</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">24GB GDDR6X</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDSOAgT-EHUX-BB_M6-ntE6fAXmx9qQhLhKs4mJ3vI-kKB67DuDeCr6qwJ1jLfxgNW_qZDakvldnVGctNmsJDzT0n7YbauHsczDnOCgQuFJpgs4ksE4Dq8N-FzAriCEhZ6NnUQ5cLwq_EFU1Kdn_ZFVygds6HGKaF0rpL-NhzrAqSzdi9sLIVyjMr64meh_J2i2wEsHMk8T-Gz4fmcue7H9ugDRvtOr-BpMQnz4O1aNop89ES3sKvDQpLe_-_PjoCneaR64YOoYA3e");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Tarjeta Gráfica AMD Radeon RX 7900 XTX</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">24GB GDDR6</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuChX1icdKIHBJI1qh1ZjR7wojfmVl7izWRLE916hzgZkb9HSupwPjKeABqXDmHMfLVpK4CwUwH0uK6eozL0Zm5lJOe97gBrseAE3WC6RRdRpbwCYAd367TVD-yFX9cKm93PrEu0h4WGjXQ2hR2fc71XlTQ1eP4xElk9eUIZW0BZdBRri0FxqAk-qnquoav23E-9sC-Iez9MDx6t1iMZpDMBLCJuVSj8_E6fcNvzOkGlNb73c2m4s00LZvmmDBoFTymMEhL-MlgR8q1p");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Tarjeta Gráfica NVIDIA GeForce RTX 4080</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">16GB GDDR6X</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAlEuH_gu3PGLj38PICEU5ycg4_vcV1FWoZ1l7Xqwj1rz_LlbSBgo6r4ZoX5XGGEPYbOlv_oo52hQXw9zGiTmA1ifERg9xBohxTUcZ1A_JmLu1gXQfED3f1lsqFDTazIZyDU-Hd4LG29Ic_L9E3ljfRoSyAJrZpq1obk2mvqt84pNy0_rnWOK8V5tWCH1gmOKokuTHx-h1gkIfv6iu2rhPvOuxuZdhno7X44yxNr5hG68Mvie7SVZDkHuk-unz2qaPDe4skcp4F8eqY");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Tarjeta Gráfica AMD Radeon RX 7800 XT</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">16GB GDDR6</p>
+                </div>
+              </div>
+            </div>
+            <h2 class="text-[#111811] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Memorias RAM</h2>
+            <div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-3 p-4">
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCOQpBTUa_qdj33pQKsJeHcNdMpNOW9-w8syPn9UIuEWY0JqQwSkIWyCYGNtV4jPdhprf74G0skg2gi73alzMZKj2DGdRBEpo0GIPQsQbrKUlonZ5I2j-38PC2BoqnqR-6haJXR42ycNlB1DQyBj7ZnI5q_egWZB4Q6IPzq1zEIHq5GWKdEZP45byCyz51gN7P9pBuDdRIqY8mYgDxaL0pvMjSC4-oqJMPZjITavP9Y1I5ZuL2XPstGAUXc85pEsrIGNV1P_PHzJrZK");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Memoria RAM Corsair Vengeance 32GB</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">DDR5, 5600MHz</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDAxs2EIaCRwkV2SIZVHn-HjccqDzsB9BAt4UwJDncwhxNlSDwEbjCKC2CPNL8UfYnzZXLumyzN-A3P20xySDsAmeoC7KXsuIhRdAmCzmQw6V76RhsB1KwVN8zqv3x32vDhvA4_QKMbBKOQrp4boEY4oUr3DQgnSR5wjof4Hkl281uLzM_zB-bPgTDCRDaU5YJQZzdb7mV-fRbuY8_FjnJADoy0kf-KjzW7EXoY_IVvSOQ_sVth2wbj9jvTsRcL2kQ3OCKrpY25nnVx");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Memoria RAM G.Skill Trident Z 32GB</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">DDR5, 6000MHz</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBaUkM53f4qE8FpVUNO6TBm4yJ300dTGB507d44N1OuhjT_ob5wrzWlUbzCXu4BEiLQZ5CX_CwLjLKQKL7UUtl-iQYIhqvNTpECrcVe-7JyJIPN3wmGdKDw2VVRg19-1Z6IgyM8wAiSpkiPy9kiqX0bK0RHur2dxwEEo8-ke_5-oZHusnobwrvR21wKm5ImvcvR0mmDTu0Rh-Q7TcdH_rbikPlYzSSTn2wMLZy8Mvcb9t6ybtHcE78k_CWLylZ0DbwsK957snPQF5yY");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Memoria RAM Kingston Fury 16GB</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">DDR4, 3200MHz</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-3 pb-3">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTDvLSATaXtlfPj2QVP-mFv4wXHevPPbbuQusXE0IoegvPf2H4wuyhyeEw_u6H_vzYEl0B_dODzmuqqTFBLuirCvr4otRMae8UkIw8xpkch4-vk4zBPb6xlCx1c3oyQyhIeEhqxj-Wpa287vd2c6sveXoTdnIpIIt3uVNNCPY5cFNSr2dBgWoe7hVhHcgJ_yPk-xP8c-VdahTmgrm36apc497DKDOPTKqpGJs3iFvDgnZHQANrbnnCraJo52hkGtmNHrNnXKQ2aDUc");'
+                ></div>
+                <div>
+                  <p class="text-[#111811] text-base font-medium leading-normal">Memoria RAM Crucial Ballistix 16GB</p>
+                  <p class="text-[#5f865f] text-sm font-normal leading-normal">DDR4, 3600MHz</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="flex justify-center">
+          <div class="flex max-w-[960px] flex-1 flex-col">
+            <footer class="flex flex-col gap-6 px-5 py-10 text-center @container">
+              <div class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+                <a class="text-[#5f865f] text-base font-normal leading-normal min-w-40" href="#">Política de Privacidad</a>
+                <a class="text-[#5f865f] text-base font-normal leading-normal min-w-40" href="#">Términos de Servicio</a>
+                <a class="text-[#5f865f] text-base font-normal leading-normal min-w-40" href="#">Preguntas Frecuentes</a>
+              </div>
+              <div class="flex flex-wrap justify-center gap-4">
+                <a href="#">
+                  <div class="text-[#5f865f]" data-icon="TwitterLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M247.39,68.94A8,8,0,0,0,240,64H209.57A48.66,48.66,0,0,0,168.1,40a46.91,46.91,0,0,0-33.75,13.7A47.9,47.9,0,0,0,120,88v6.09C79.74,83.47,46.81,50.72,46.46,50.37a8,8,0,0,0-13.65,4.92c-4.31,47.79,9.57,79.77,22,98.18a110.93,110.93,0,0,0,21.88,24.2c-15.23,17.53-39.21,26.74-39.47,26.84a8,8,0,0,0-3.85,11.93c.75,1.12,3.75,5.05,11.08,8.72C53.51,229.7,65.48,232,80,232c70.67,0,129.72-54.42,135.75-124.44l29.91-29.9A8,8,0,0,0,247.39,68.94Zm-45,29.41a8,8,0,0,0-2.32,5.14C196,166.58,143.28,216,80,216c-10.56,0-18-1.4-23.22-3.08,11.51-6.25,27.56-17,37.88-32.48A8,8,0,0,0,92,169.08c-.47-.27-43.91-26.34-44-96,16,13,45.25,33.17,78.67,38.79A8,8,0,0,0,136,104V88a32,32,0,0,1,9.6-22.92A30.94,30.94,0,0,1,167.9,56c12.66.16,24.49,7.88,29.44,19.21A8,8,0,0,0,204.67,80h16Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+                <a href="#">
+                  <div class="text-[#5f865f]" data-icon="InstagramLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+                <a href="#">
+                  <div class="text-[#5f865f]" data-icon="FacebookLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+              </div>
+              <p class="text-[#5f865f] text-base font-normal leading-normal">© 2025 DistriTech. Todos los derechos reservados.</p>
+            </footer>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
